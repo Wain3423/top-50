@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vienna Nightlife Guide - Die 50 besten Bars und Clubs von Wien</title>
+    <meta name="description" content="Entdecke die besten Bars und Clubs in Wien, sortiert nach Google-Bewertung.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="bg-glow"></div>
+    <div class="bg-grid"></div>
+
+    <header>
+        <div class="container">
+            <h1>VIENNA <span class="neon-text">NIGHTS</span></h1>
+            <p class="subtitle">Die 50 besten Bars und Clubs von Wien • Kuratiert & Getestet</p>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Alle</button>
+                <button class="filter-btn" data-filter="Club">Clubs</button>
+                <button class="filter-btn" data-filter="Bar">Bars</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div id="venue-list" class="grid">
+            <!-- Venues will be injected here via JS -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vienna Nightlife Guide</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
